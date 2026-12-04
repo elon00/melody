@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms melody_reentrancy_blocked
+#print axioms melody_underpaid_rejected
+#print axioms melody_zero_owner_rejected
+#print axioms melody_mint_preserves_cap
+#print axioms melody_mint_conserves_supply_diff
+end LeanVerify
